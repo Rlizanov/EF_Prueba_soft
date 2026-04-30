@@ -28,11 +28,17 @@ public class LoginPage {
         );
     }
 
-    private WebElement getLoginButton(){
+    /*private WebElement getLoginButton(){
         return  driver.findElement(
                 AppiumBy.androidUIAutomator(
                         "new UiSelector().className(\"android.widget.Button\").instance(1)"
                 )
+        );
+    }*/
+
+    private WebElement getLoginButton() {
+        return driver.findElement(
+                AppiumBy.xpath("//android.widget.TextView[@text='Iniciar Sesión']")
         );
     }
 
